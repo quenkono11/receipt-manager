@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "REC-2026-20589",
+  "store": {
+    "name": "Old",
+    "location": ""
+  },
+  "purchasedAt": "2026-03-04T12:30",
+  "currency": "EUR",
+  "items": [
+    {
+      "name": "Milk",
+      "quantity": 2,
+      "unitPriceMinor": 129
+    }
+  ],
+  "taxMinor": 17,
+  "taxIncluded": false,
+  "totalMinor": 275,
+  "notes": "n",
+  "createdAt": "2026-02-01T10:00:00.000Z",
+  "updatedAt": "2026-02-01T10:00:00.000Z"
+}

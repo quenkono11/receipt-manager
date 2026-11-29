@@ -1,0 +1,876 @@
+{
+  "totals": [
+    {
+      "input": {
+        "taxIncluded": true,
+        "items": [
+          {
+            "name": "a",
+            "quantity": 1,
+            "unitPriceMinor": 1190,
+            "discountPct": 0,
+            "taxRatePct": 19
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 1190,
+        "itemDiscount": 0,
+        "receiptDiscount": 0,
+        "taxByRate": [
+          {
+            "rate": 19,
+            "base": 1190,
+            "tax": 190
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 190,
+        "total": 1190
+      }
+    },
+    {
+      "input": {
+        "taxIncluded": false,
+        "items": [
+          {
+            "name": "a",
+            "quantity": 1,
+            "unitPriceMinor": 1000,
+            "discountPct": 0,
+            "taxRatePct": 19
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 1000,
+        "itemDiscount": 0,
+        "receiptDiscount": 0,
+        "taxByRate": [
+          {
+            "rate": 19,
+            "base": 1000,
+            "tax": 190
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 190,
+        "total": 1190
+      }
+    },
+    {
+      "input": {
+        "taxIncluded": true,
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 2,
+            "unitPriceMinor": 129,
+            "discountPct": 0,
+            "taxRatePct": 7
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unitPriceMinor": 100,
+            "discountPct": 0,
+            "taxRatePct": 19
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "unitPriceMinor": 250,
+            "discountPct": 0,
+            "taxRatePct": 7
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 608,
+        "itemDiscount": 0,
+        "receiptDiscount": 0,
+        "taxByRate": [
+          {
+            "rate": 7,
+            "base": 508,
+            "tax": 33
+          },
+          {
+            "rate": 19,
+            "base": 100,
+            "tax": 16
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 49,
+        "total": 608
+      }
+    },
+    {
+      "input": {
+        "taxIncluded": true,
+        "discountPct": 50,
+        "items": [
+          {
+            "name": "a",
+            "quantity": 1,
+            "unitPriceMinor": 2000,
+            "discountPct": 10,
+            "taxRatePct": 0
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 2000,
+        "itemDiscount": 200,
+        "receiptDiscount": 900,
+        "taxByRate": [
+          {
+            "rate": 0,
+            "base": 900,
+            "tax": 0
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 0,
+        "total": 900
+      }
+    },
+    {
+      "input": {
+        "taxIncluded": false,
+        "legacyTaxMinor": 17,
+        "items": [
+          {
+            "name": "a",
+            "quantity": 2,
+            "unitPriceMinor": 129,
+            "discountPct": 0,
+            "taxRatePct": null
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 258,
+        "itemDiscount": 0,
+        "receiptDiscount": 0,
+        "taxByRate": [
+          {
+            "rate": 0,
+            "base": 258,
+            "tax": 0
+          }
+        ],
+        "legacyTax": 17,
+        "tax": 17,
+        "total": 275
+      }
+    },
+    {
+      "input": {
+        "taxIncluded": true,
+        "legacyTaxMinor": 17,
+        "items": [
+          {
+            "name": "a",
+            "quantity": 2,
+            "unitPriceMinor": 129,
+            "discountPct": 0,
+            "taxRatePct": null
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 258,
+        "itemDiscount": 0,
+        "receiptDiscount": 0,
+        "taxByRate": [
+          {
+            "rate": 0,
+            "base": 258,
+            "tax": 0
+          }
+        ],
+        "legacyTax": 17,
+        "tax": 17,
+        "total": 258
+      }
+    },
+    {
+      "input": {
+        "items": [
+          {
+            "name": "a",
+            "quantity": 1,
+            "unitPriceMinor": 5,
+            "discountPct": 50,
+            "taxRatePct": null
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 5,
+        "itemDiscount": 2,
+        "receiptDiscount": 0,
+        "taxByRate": [
+          {
+            "rate": 0,
+            "base": 3,
+            "tax": 0
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 0,
+        "total": 3
+      }
+    },
+    {
+      "input": {
+        "items": [
+          {
+            "name": "a",
+            "quantity": 1,
+            "unitPriceMinor": -5,
+            "discountPct": 50,
+            "taxRatePct": null
+          }
+        ]
+      },
+      "output": {
+        "subtotal": -5,
+        "itemDiscount": -2,
+        "receiptDiscount": 0,
+        "taxByRate": [
+          {
+            "rate": 0,
+            "base": -3,
+            "tax": 0
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 0,
+        "total": -3
+      }
+    },
+    {
+      "input": {
+        "taxIncluded": false,
+        "discountPct": 12.5,
+        "items": [
+          {
+            "name": "x",
+            "quantity": 3.25,
+            "unitPriceMinor": 1999,
+            "discountPct": 10,
+            "taxRatePct": 7,
+            "category": "Food"
+          },
+          {
+            "name": "y",
+            "quantity": 0.5,
+            "unitPriceMinor": 3333,
+            "discountPct": 33.3,
+            "taxRatePct": 19,
+            "category": "Home"
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 8164,
+        "itemDiscount": 1205,
+        "receiptDiscount": 870,
+        "taxByRate": [
+          {
+            "rate": 7,
+            "base": 5116,
+            "tax": 358
+          },
+          {
+            "rate": 19,
+            "base": 973,
+            "tax": 185
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 543,
+        "total": 6632
+      }
+    },
+    {
+      "input": {
+        "taxIncluded": true,
+        "discountPct": 5,
+        "items": [
+          {
+            "name": "jpy-like",
+            "quantity": 1,
+            "unitPriceMinor": 1500,
+            "discountPct": 0,
+            "taxRatePct": 10
+          }
+        ],
+        "currency": "JPY"
+      },
+      "output": {
+        "subtotal": 1500,
+        "itemDiscount": 0,
+        "receiptDiscount": 75,
+        "taxByRate": [
+          {
+            "rate": 10,
+            "base": 1425,
+            "tax": 130
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 130,
+        "total": 1425
+      }
+    },
+    {
+      "input": {
+        "taxIncluded": true,
+        "items": [
+          {
+            "name": "zero",
+            "quantity": 1,
+            "unitPriceMinor": 0,
+            "discountPct": 0,
+            "taxRatePct": 0
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 0,
+        "itemDiscount": 0,
+        "receiptDiscount": 0,
+        "taxByRate": [
+          {
+            "rate": 0,
+            "base": 0,
+            "tax": 0
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 0,
+        "total": 0
+      }
+    },
+    {
+      "input": {
+        "taxIncluded": false,
+        "discountPct": 0,
+        "items": [
+          {
+            "name": "multi",
+            "quantity": 1,
+            "unitPriceMinor": 100,
+            "discountPct": 0,
+            "taxRatePct": 0
+          },
+          {
+            "name": "multi2",
+            "quantity": 2,
+            "unitPriceMinor": 250,
+            "discountPct": 5,
+            "taxRatePct": 7
+          },
+          {
+            "name": "multi3",
+            "quantity": 1,
+            "unitPriceMinor": 999,
+            "discountPct": 0,
+            "taxRatePct": 19,
+            "category": "Cat"
+          }
+        ]
+      },
+      "output": {
+        "subtotal": 1599,
+        "itemDiscount": 25,
+        "receiptDiscount": 0,
+        "taxByRate": [
+          {
+            "rate": 0,
+            "base": 100,
+            "tax": 0
+          },
+          {
+            "rate": 7,
+            "base": 475,
+            "tax": 33
+          },
+          {
+            "rate": 19,
+            "base": 999,
+            "tax": 190
+          }
+        ],
+        "legacyTax": 0,
+        "tax": 223,
+        "total": 1797
+      }
+    }
+  ],
+  "itemLines": [
+    {
+      "input": {
+        "name": "a",
+        "quantity": 2,
+        "unitPriceMinor": 129,
+        "discountPct": 10,
+        "taxRatePct": 7
+      },
+      "output": {
+        "gross": 258,
+        "afterItem": 232
+      }
+    },
+    {
+      "input": {
+        "name": "b",
+        "quantity": 1,
+        "unitPriceMinor": -5,
+        "discountPct": 50,
+        "taxRatePct": 0
+      },
+      "output": {
+        "gross": -5,
+        "afterItem": -3
+      }
+    },
+    {
+      "input": {
+        "name": "c",
+        "quantity": 0.5,
+        "unitPriceMinor": 3333,
+        "discountPct": 33.3,
+        "taxRatePct": 19
+      },
+      "output": {
+        "gross": 1667,
+        "afterItem": 1112
+      }
+    }
+  ],
+  "validation": [
+    {
+      "input": {
+        "id": "REC-2026-00001",
+        "purchasedAt": "2026-03-04T12:30",
+        "currency": "EUR",
+        "items": []
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "id": "bad",
+        "purchasedAt": "2026-03-04T12:30",
+        "currency": "EUR",
+        "items": []
+      },
+      "output": "invalid or missing id"
+    },
+    {
+      "input": {
+        "id": "REC-2026-00001",
+        "key": "XYZ",
+        "purchasedAt": "2026-03-04T12:30",
+        "currency": "EUR",
+        "items": []
+      },
+      "output": "invalid key"
+    },
+    {
+      "input": {
+        "id": "REC-2026-00001",
+        "purchasedAt": "bad",
+        "currency": "EUR",
+        "items": []
+      },
+      "output": "invalid or missing purchasedAt"
+    },
+    {
+      "input": {
+        "id": "REC-2026-00001",
+        "purchasedAt": "2026-03-04T12:30",
+        "currency": "EUR",
+        "items": [
+          {
+            "quantity": "x",
+            "unitPriceMinor": 1
+          }
+        ]
+      },
+      "output": "an item has an invalid quantity or price"
+    }
+  ],
+  "sanitizeInput": {
+    "store": {
+      "name": " Rewe ",
+      "location": " Berlin "
+    },
+    "purchasedAt": "2026-03-04T12:30:55",
+    "currency": "eur",
+    "taxIncluded": true,
+    "items": [
+      {
+        "name": "Milk",
+        "quantity": 2,
+        "unitPriceMinor": 129,
+        "discountPct": 0,
+        "taxRatePct": 7,
+        "category": "Groceries"
+      },
+      {
+        "name": "",
+        "quantity": 1,
+        "unitPriceMinor": 0,
+        "discountPct": 0,
+        "taxRatePct": null
+      },
+      {
+        "name": "Bad%",
+        "quantity": 1,
+        "unitPriceMinor": 100,
+        "discountPct": 500,
+        "taxRatePct": "x",
+        "category": "  "
+      },
+      {
+        "name": "LongCat",
+        "quantity": 1,
+        "unitPriceMinor": 50,
+        "discountPct": 0,
+        "taxRatePct": 19,
+        "category": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    ],
+    "discountPct": 10,
+    "notes": "n"
+  },
+  "sanitize": {
+    "schemaVersion": 2,
+    "id": "REC-2026-00001",
+    "key": "a1b2c3d4",
+    "store": {
+      "name": "Rewe",
+      "location": "Berlin"
+    },
+    "purchasedAt": "2026-03-04T12:30",
+    "currency": "EUR",
+    "items": [
+      {
+        "name": "Milk",
+        "category": "Groceries",
+        "quantity": 2,
+        "unitPriceMinor": 129,
+        "discountPct": 0,
+        "taxRatePct": 7
+      },
+      {
+        "name": "Bad%",
+        "quantity": 1,
+        "unitPriceMinor": 100,
+        "discountPct": 100,
+        "taxRatePct": null
+      },
+      {
+        "name": "LongCat",
+        "category": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "quantity": 1,
+        "unitPriceMinor": 50,
+        "discountPct": 0,
+        "taxRatePct": 19
+      }
+    ],
+    "discountPct": 10,
+    "taxIncluded": true,
+    "taxMinor": 22,
+    "totalMinor": 277,
+    "notes": "n",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-02T00:00:00.000Z"
+  },
+  "migrateV1Input": {
+    "schemaVersion": 1,
+    "id": "REC-2026-20589",
+    "store": {
+      "name": "Old",
+      "location": ""
+    },
+    "purchasedAt": "2026-03-04T12:30",
+    "currency": "EUR",
+    "items": [
+      {
+        "name": "Milk",
+        "quantity": 2,
+        "unitPriceMinor": 129
+      }
+    ],
+    "taxMinor": 17,
+    "taxIncluded": false,
+    "totalMinor": 275,
+    "notes": "n",
+    "createdAt": "2026-02-01T10:00:00.000Z",
+    "updatedAt": "2026-02-01T10:00:00.000Z"
+  },
+  "migrateV1": {
+    "schemaVersion": 2,
+    "id": "REC-2026-20589",
+    "key": "58af15f8",
+    "store": {
+      "name": "Old",
+      "location": ""
+    },
+    "purchasedAt": "2026-03-04T12:30",
+    "currency": "EUR",
+    "items": [
+      {
+        "name": "Milk",
+        "quantity": 2,
+        "unitPriceMinor": 129,
+        "discountPct": 0,
+        "taxRatePct": null
+      }
+    ],
+    "discountPct": 0,
+    "taxIncluded": false,
+    "legacyTaxMinor": 17,
+    "taxMinor": 17,
+    "totalMinor": 275,
+    "notes": "n",
+    "createdAt": "2026-02-01T10:00:00.000Z",
+    "updatedAt": "2026-02-01T10:00:00.000Z"
+  },
+  "migrateV1BInput": {
+    "schemaVersion": 1,
+    "id": "REC-2026-11111",
+    "store": {
+      "name": "Old2",
+      "location": "L"
+    },
+    "purchasedAt": "2026-01-04T12:30",
+    "currency": "EUR",
+    "items": [
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "unitPriceMinor": 250
+      }
+    ],
+    "taxMinor": 0,
+    "taxIncluded": true,
+    "totalMinor": 250,
+    "notes": "",
+    "createdAt": "2026-02-02T10:00:00.000Z",
+    "updatedAt": "2026-02-02T10:00:00.000Z"
+  },
+  "migrateV1B": {
+    "schemaVersion": 2,
+    "id": "REC-2026-11111",
+    "key": "0b7effaf",
+    "store": {
+      "name": "Old2",
+      "location": "L"
+    },
+    "purchasedAt": "2026-01-04T12:30",
+    "currency": "EUR",
+    "items": [
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "unitPriceMinor": 250,
+        "discountPct": 0,
+        "taxRatePct": null
+      }
+    ],
+    "discountPct": 0,
+    "taxIncluded": true,
+    "taxMinor": 0,
+    "totalMinor": 250,
+    "notes": "",
+    "createdAt": "2026-02-02T10:00:00.000Z",
+    "updatedAt": "2026-02-02T10:00:00.000Z"
+  },
+  "deriveKeyV1": "58af15f8",
+  "planNumbers": {
+    "input": [
+      {
+        "purchasedAt": "2026-05-01T10:00",
+        "key": "bbbbbbbb",
+        "createdAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "purchasedAt": "2026-03-01T10:00",
+        "key": "aaaaaaaa",
+        "createdAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "purchasedAt": "2025-12-31T23:59",
+        "key": "cccccccc",
+        "createdAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "purchasedAt": "2026-05-01T10:00",
+        "key": "dddddddd",
+        "createdAt": "2026-01-02T00:00:00.000Z"
+      }
+    ],
+    "output": {
+      "aaaaaaaa": {
+        "id": "REC-2026-00001",
+        "file": "REC-2026-00001_aaaaaaaa.json"
+      },
+      "bbbbbbbb": {
+        "id": "REC-2026-00002",
+        "file": "REC-2026-00002_bbbbbbbb.json"
+      },
+      "dddddddd": {
+        "id": "REC-2026-00003",
+        "file": "REC-2026-00003_dddddddd.json"
+      },
+      "cccccccc": {
+        "id": "REC-2025-00001",
+        "file": "REC-2025-00001_cccccccc.json"
+      }
+    }
+  },
+  "fileNameFor": {
+    "input": {
+      "id": "REC-2026-00001",
+      "key": "a1b2c3d4"
+    },
+    "output": "REC-2026-00001_a1b2c3d4.json"
+  },
+  "formatId": [
+    {
+      "input": {
+        "y": 2026,
+        "n": 1
+      },
+      "output": "REC-2026-00001"
+    },
+    {
+      "input": {
+        "y": 2025,
+        "n": 12345
+      },
+      "output": "REC-2025-12345"
+    }
+  ],
+  "update": {
+    "parseVersion": [
+      {
+        "s": "v1.2.0",
+        "out": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "s": "1.2.0",
+        "out": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "s": "1.2.0-beta",
+        "out": null
+      },
+      {
+        "s": "x",
+        "out": null
+      },
+      {
+        "s": "",
+        "out": null
+      },
+      {
+        "s": "v2.0.0",
+        "out": [
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "isNewer": [
+      {
+        "r": "v1.2.0",
+        "l": "1.1.1",
+        "out": true
+      },
+      {
+        "r": "1.1.1",
+        "l": "1.1.1",
+        "out": false
+      },
+      {
+        "r": "1.0.9",
+        "l": "1.1.0",
+        "out": false
+      },
+      {
+        "r": "garbage",
+        "l": "1.1.0",
+        "out": false
+      },
+      {
+        "r": "2.0.0",
+        "l": "1.99.99",
+        "out": true
+      },
+      {
+        "r": "1.10.0",
+        "l": "1.9.9",
+        "out": true
+      }
+    ],
+    "repoFromPackage": [
+      {
+        "in": "github:me/receipt-manager",
+        "out": "me/receipt-manager"
+      },
+      {
+        "in": "me/receipt-manager",
+        "out": "me/receipt-manager"
+      },
+      {
+        "in": "https://github.com/me/receipt-manager.git",
+        "out": "me/receipt-manager"
+      },
+      {
+        "in": "git+https://github.com/me/receipt-manager.git",
+        "out": "me/receipt-manager"
+      },
+      {
+        "in": {
+          "type": "git",
+          "url": "git+https://github.com/me/receipt-manager.git"
+        },
+        "out": "me/receipt-manager"
+      },
+      {
+        "in": "",
+        "out": null
+      },
+      {
+        "in": null,
+        "out": null
+      },
+      {
+        "in": "https://gitlab.com/me/x",
+        "out": null
+      },
+      {
+        "in": "me/x/y",
+        "out": null
+      }
+    ]
+  }
+}

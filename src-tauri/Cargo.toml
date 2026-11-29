@@ -1,0 +1,37 @@
+[package]
+name = "receipt-manager"
+version = "2.0.0"
+description = "Receipt manager / Belegverwaltung"
+authors = ["Receipt Manager"]
+license = "GPL-3.0-only"
+repository = "https://github.com/quenkono11/receipt-manager"
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "receipt_manager_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
+notify = { version = "6", default-features = false, features = ["macos_fsevent"] }
+reqwest = { version = "0.12", default-features = true, features = ["json", "rustls-tls"] }
+tokio = { version = "1", features = ["sync", "time", "fs", "macros", "rt-multi-thread"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+rand = "0.8"
+sha2 = "0.10"
+hex = "0.4"
+url = "2"
+once_cell = "1"
+directories = "5"
+
+[dev-dependencies]
+tempfile = "3"

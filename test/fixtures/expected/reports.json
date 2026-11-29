@@ -1,0 +1,2406 @@
+{
+  "list": [
+    {
+      "id": "REC-X",
+      "purchasedAt": "2026-10-31T10:00",
+      "currency": "EUR",
+      "store": {
+        "name": "A",
+        "location": ""
+      },
+      "taxIncluded": true,
+      "items": [
+        {
+          "name": "x",
+          "quantity": 1,
+          "unitPriceMinor": 1000,
+          "discountPct": 0,
+          "taxRatePct": 19
+        }
+      ]
+    },
+    {
+      "id": "REC-X",
+      "purchasedAt": "2026-11-02T10:00",
+      "currency": "EUR",
+      "store": {
+        "name": "A",
+        "location": ""
+      },
+      "taxIncluded": true,
+      "items": [
+        {
+          "name": "x",
+          "quantity": 1,
+          "unitPriceMinor": 500,
+          "discountPct": 0,
+          "taxRatePct": 19,
+          "category": "Food"
+        }
+      ]
+    },
+    {
+      "id": "REC-X",
+      "purchasedAt": "2026-11-02T18:00",
+      "currency": "EUR",
+      "store": {
+        "name": "B",
+        "location": ""
+      },
+      "taxIncluded": true,
+      "items": [
+        {
+          "name": "x",
+          "quantity": 1,
+          "unitPriceMinor": 250,
+          "discountPct": 0,
+          "taxRatePct": 19,
+          "category": "Food"
+        }
+      ]
+    },
+    {
+      "id": "REC-X",
+      "purchasedAt": "2026-11-20T10:00",
+      "currency": "EUR",
+      "store": {
+        "name": "A",
+        "location": ""
+      },
+      "taxIncluded": true,
+      "items": [
+        {
+          "name": "x",
+          "quantity": 1,
+          "unitPriceMinor": 120,
+          "discountPct": 0,
+          "taxRatePct": 19,
+          "category": "Home"
+        }
+      ]
+    },
+    {
+      "id": "REC-X",
+      "purchasedAt": "2026-11-21T10:00",
+      "currency": "USD",
+      "store": {
+        "name": "A",
+        "location": ""
+      },
+      "taxIncluded": true,
+      "items": [
+        {
+          "name": "x",
+          "quantity": 1,
+          "unitPriceMinor": 99,
+          "discountPct": 0,
+          "taxRatePct": 19
+        }
+      ]
+    },
+    {
+      "id": "REC-X",
+      "purchasedAt": "2026-12-01T10:00",
+      "currency": "EUR",
+      "store": {
+        "name": "A",
+        "location": ""
+      },
+      "taxIncluded": true,
+      "items": [
+        {
+          "name": "x",
+          "quantity": 1,
+          "unitPriceMinor": 777,
+          "discountPct": 0,
+          "taxRatePct": 19
+        }
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "period": "month",
+      "anchor": "2026-11-15",
+      "currency": "",
+      "receipts": [
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-10-31T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 1000,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 500,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T18:00",
+          "currency": "EUR",
+          "store": {
+            "name": "B",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 250,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-20T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 120,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Home"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-21T10:00",
+          "currency": "USD",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 99,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-12-01T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 777,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        }
+      ],
+      "output": {
+        "range": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "key": "2026-11",
+        "currencies": [
+          {
+            "code": "EUR",
+            "count": 3
+          },
+          {
+            "code": "USD",
+            "count": 1
+          }
+        ],
+        "currency": "EUR",
+        "totals": {
+          "count": 3,
+          "taxMinor": 139,
+          "totalMinor": 870
+        },
+        "average": 290,
+        "buckets": [
+          {
+            "key": "2026-11-01",
+            "from": "2026-11-01",
+            "to": "2026-11-01",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-02",
+            "from": "2026-11-02",
+            "to": "2026-11-02",
+            "count": 2,
+            "totalMinor": 750
+          },
+          {
+            "key": "2026-11-03",
+            "from": "2026-11-03",
+            "to": "2026-11-03",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-04",
+            "from": "2026-11-04",
+            "to": "2026-11-04",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-05",
+            "from": "2026-11-05",
+            "to": "2026-11-05",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-06",
+            "from": "2026-11-06",
+            "to": "2026-11-06",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-07",
+            "from": "2026-11-07",
+            "to": "2026-11-07",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-08",
+            "from": "2026-11-08",
+            "to": "2026-11-08",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-09",
+            "from": "2026-11-09",
+            "to": "2026-11-09",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-10",
+            "from": "2026-11-10",
+            "to": "2026-11-10",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-11",
+            "from": "2026-11-11",
+            "to": "2026-11-11",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-12",
+            "from": "2026-11-12",
+            "to": "2026-11-12",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-13",
+            "from": "2026-11-13",
+            "to": "2026-11-13",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-14",
+            "from": "2026-11-14",
+            "to": "2026-11-14",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-15",
+            "from": "2026-11-15",
+            "to": "2026-11-15",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-16",
+            "from": "2026-11-16",
+            "to": "2026-11-16",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-17",
+            "from": "2026-11-17",
+            "to": "2026-11-17",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-18",
+            "from": "2026-11-18",
+            "to": "2026-11-18",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-19",
+            "from": "2026-11-19",
+            "to": "2026-11-19",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-20",
+            "from": "2026-11-20",
+            "to": "2026-11-20",
+            "count": 1,
+            "totalMinor": 120
+          },
+          {
+            "key": "2026-11-21",
+            "from": "2026-11-21",
+            "to": "2026-11-21",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-22",
+            "from": "2026-11-22",
+            "to": "2026-11-22",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-23",
+            "from": "2026-11-23",
+            "to": "2026-11-23",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-24",
+            "from": "2026-11-24",
+            "to": "2026-11-24",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-25",
+            "from": "2026-11-25",
+            "to": "2026-11-25",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-26",
+            "from": "2026-11-26",
+            "to": "2026-11-26",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-27",
+            "from": "2026-11-27",
+            "to": "2026-11-27",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-28",
+            "from": "2026-11-28",
+            "to": "2026-11-28",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-29",
+            "from": "2026-11-29",
+            "to": "2026-11-29",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-30",
+            "from": "2026-11-30",
+            "to": "2026-11-30",
+            "count": 0,
+            "totalMinor": 0
+          }
+        ],
+        "receipts": [
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-02T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 500,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Food"
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-02T18:00",
+            "currency": "EUR",
+            "store": {
+              "name": "B",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 250,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Food"
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-20T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 120,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Home"
+              }
+            ]
+          }
+        ],
+        "previous": {
+          "range": {
+            "from": "2026-10-01",
+            "to": "2026-10-31"
+          },
+          "count": 1,
+          "totalMinor": 1000
+        },
+        "byStore": [
+          {
+            "name": "A",
+            "count": 2,
+            "totalMinor": 620
+          },
+          {
+            "name": "B",
+            "count": 1,
+            "totalMinor": 250
+          }
+        ],
+        "byCategory": [
+          {
+            "name": "Food",
+            "count": 2,
+            "totalMinor": 750
+          },
+          {
+            "name": "Home",
+            "count": 1,
+            "totalMinor": 120
+          }
+        ]
+      }
+    },
+    {
+      "period": "month",
+      "anchor": "2026-11-15",
+      "currency": "USD",
+      "receipts": [
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-10-31T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 1000,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 500,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T18:00",
+          "currency": "EUR",
+          "store": {
+            "name": "B",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 250,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-20T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 120,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Home"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-21T10:00",
+          "currency": "USD",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 99,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-12-01T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 777,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        }
+      ],
+      "output": {
+        "range": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "key": "2026-11",
+        "currencies": [
+          {
+            "code": "EUR",
+            "count": 3
+          },
+          {
+            "code": "USD",
+            "count": 1
+          }
+        ],
+        "currency": "USD",
+        "totals": {
+          "count": 1,
+          "taxMinor": 16,
+          "totalMinor": 99
+        },
+        "average": 99,
+        "buckets": [
+          {
+            "key": "2026-11-01",
+            "from": "2026-11-01",
+            "to": "2026-11-01",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-02",
+            "from": "2026-11-02",
+            "to": "2026-11-02",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-03",
+            "from": "2026-11-03",
+            "to": "2026-11-03",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-04",
+            "from": "2026-11-04",
+            "to": "2026-11-04",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-05",
+            "from": "2026-11-05",
+            "to": "2026-11-05",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-06",
+            "from": "2026-11-06",
+            "to": "2026-11-06",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-07",
+            "from": "2026-11-07",
+            "to": "2026-11-07",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-08",
+            "from": "2026-11-08",
+            "to": "2026-11-08",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-09",
+            "from": "2026-11-09",
+            "to": "2026-11-09",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-10",
+            "from": "2026-11-10",
+            "to": "2026-11-10",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-11",
+            "from": "2026-11-11",
+            "to": "2026-11-11",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-12",
+            "from": "2026-11-12",
+            "to": "2026-11-12",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-13",
+            "from": "2026-11-13",
+            "to": "2026-11-13",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-14",
+            "from": "2026-11-14",
+            "to": "2026-11-14",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-15",
+            "from": "2026-11-15",
+            "to": "2026-11-15",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-16",
+            "from": "2026-11-16",
+            "to": "2026-11-16",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-17",
+            "from": "2026-11-17",
+            "to": "2026-11-17",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-18",
+            "from": "2026-11-18",
+            "to": "2026-11-18",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-19",
+            "from": "2026-11-19",
+            "to": "2026-11-19",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-20",
+            "from": "2026-11-20",
+            "to": "2026-11-20",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-21",
+            "from": "2026-11-21",
+            "to": "2026-11-21",
+            "count": 1,
+            "totalMinor": 99
+          },
+          {
+            "key": "2026-11-22",
+            "from": "2026-11-22",
+            "to": "2026-11-22",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-23",
+            "from": "2026-11-23",
+            "to": "2026-11-23",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-24",
+            "from": "2026-11-24",
+            "to": "2026-11-24",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-25",
+            "from": "2026-11-25",
+            "to": "2026-11-25",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-26",
+            "from": "2026-11-26",
+            "to": "2026-11-26",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-27",
+            "from": "2026-11-27",
+            "to": "2026-11-27",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-28",
+            "from": "2026-11-28",
+            "to": "2026-11-28",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-29",
+            "from": "2026-11-29",
+            "to": "2026-11-29",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-30",
+            "from": "2026-11-30",
+            "to": "2026-11-30",
+            "count": 0,
+            "totalMinor": 0
+          }
+        ],
+        "receipts": [
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-21T10:00",
+            "currency": "USD",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 99,
+                "discountPct": 0,
+                "taxRatePct": 19
+              }
+            ]
+          }
+        ],
+        "previous": {
+          "range": {
+            "from": "2026-10-01",
+            "to": "2026-10-31"
+          },
+          "count": 0,
+          "totalMinor": 0
+        },
+        "byStore": [
+          {
+            "name": "A",
+            "count": 1,
+            "totalMinor": 99
+          }
+        ],
+        "byCategory": []
+      }
+    },
+    {
+      "period": "year",
+      "anchor": "2026-06-01",
+      "currency": "EUR",
+      "receipts": [
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-10-31T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 1000,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 500,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T18:00",
+          "currency": "EUR",
+          "store": {
+            "name": "B",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 250,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-20T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 120,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Home"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-21T10:00",
+          "currency": "USD",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 99,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-12-01T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 777,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        }
+      ],
+      "output": {
+        "range": {
+          "from": "2026-01-01",
+          "to": "2026-12-31"
+        },
+        "key": "2026",
+        "currencies": [
+          {
+            "code": "EUR",
+            "count": 5
+          },
+          {
+            "code": "USD",
+            "count": 1
+          }
+        ],
+        "currency": "EUR",
+        "totals": {
+          "count": 5,
+          "taxMinor": 423,
+          "totalMinor": 2647
+        },
+        "average": 529,
+        "buckets": [
+          {
+            "key": "2026-01",
+            "from": "2026-01-01",
+            "to": "2026-01-31",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-02",
+            "from": "2026-02-01",
+            "to": "2026-02-28",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-03",
+            "from": "2026-03-01",
+            "to": "2026-03-31",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-04",
+            "from": "2026-04-01",
+            "to": "2026-04-30",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-05",
+            "from": "2026-05-01",
+            "to": "2026-05-31",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-06",
+            "from": "2026-06-01",
+            "to": "2026-06-30",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-07",
+            "from": "2026-07-01",
+            "to": "2026-07-31",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-08",
+            "from": "2026-08-01",
+            "to": "2026-08-31",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-09",
+            "from": "2026-09-01",
+            "to": "2026-09-30",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-10",
+            "from": "2026-10-01",
+            "to": "2026-10-31",
+            "count": 1,
+            "totalMinor": 1000
+          },
+          {
+            "key": "2026-11",
+            "from": "2026-11-01",
+            "to": "2026-11-30",
+            "count": 3,
+            "totalMinor": 870
+          },
+          {
+            "key": "2026-12",
+            "from": "2026-12-01",
+            "to": "2026-12-31",
+            "count": 1,
+            "totalMinor": 777
+          }
+        ],
+        "receipts": [
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-10-31T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 1000,
+                "discountPct": 0,
+                "taxRatePct": 19
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-02T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 500,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Food"
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-02T18:00",
+            "currency": "EUR",
+            "store": {
+              "name": "B",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 250,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Food"
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-20T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 120,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Home"
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-12-01T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 777,
+                "discountPct": 0,
+                "taxRatePct": 19
+              }
+            ]
+          }
+        ],
+        "previous": {
+          "range": {
+            "from": "2025-01-01",
+            "to": "2025-12-31"
+          },
+          "count": 0,
+          "totalMinor": 0
+        },
+        "byStore": [
+          {
+            "name": "A",
+            "count": 4,
+            "totalMinor": 2397
+          },
+          {
+            "name": "B",
+            "count": 1,
+            "totalMinor": 250
+          }
+        ],
+        "byCategory": [
+          {
+            "name": "",
+            "count": 2,
+            "totalMinor": 1777
+          },
+          {
+            "name": "Food",
+            "count": 2,
+            "totalMinor": 750
+          },
+          {
+            "name": "Home",
+            "count": 1,
+            "totalMinor": 120
+          }
+        ]
+      }
+    },
+    {
+      "period": "day",
+      "anchor": "2026-11-02",
+      "currency": "",
+      "receipts": [
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-10-31T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 1000,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 500,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T18:00",
+          "currency": "EUR",
+          "store": {
+            "name": "B",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 250,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-20T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 120,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Home"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-21T10:00",
+          "currency": "USD",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 99,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-12-01T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 777,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        }
+      ],
+      "output": {
+        "range": {
+          "from": "2026-11-02",
+          "to": "2026-11-02"
+        },
+        "key": "2026-11-02",
+        "currencies": [
+          {
+            "code": "EUR",
+            "count": 2
+          }
+        ],
+        "currency": "EUR",
+        "totals": {
+          "count": 2,
+          "taxMinor": 120,
+          "totalMinor": 750
+        },
+        "average": 375,
+        "buckets": [],
+        "receipts": [
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-02T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 500,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Food"
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-02T18:00",
+            "currency": "EUR",
+            "store": {
+              "name": "B",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 250,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Food"
+              }
+            ]
+          }
+        ],
+        "previous": {
+          "range": {
+            "from": "2026-11-01",
+            "to": "2026-11-01"
+          },
+          "count": 0,
+          "totalMinor": 0
+        },
+        "byStore": [
+          {
+            "name": "A",
+            "count": 1,
+            "totalMinor": 500
+          },
+          {
+            "name": "B",
+            "count": 1,
+            "totalMinor": 250
+          }
+        ],
+        "byCategory": [
+          {
+            "name": "Food",
+            "count": 2,
+            "totalMinor": 750
+          }
+        ]
+      }
+    },
+    {
+      "period": "quarter",
+      "anchor": "2026-11-02",
+      "currency": "",
+      "receipts": [
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-10-31T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 1000,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 500,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T18:00",
+          "currency": "EUR",
+          "store": {
+            "name": "B",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 250,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-20T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 120,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Home"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-21T10:00",
+          "currency": "USD",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 99,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-12-01T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 777,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        }
+      ],
+      "output": {
+        "range": {
+          "from": "2026-10-01",
+          "to": "2026-12-31"
+        },
+        "key": "2026-Q4",
+        "currencies": [
+          {
+            "code": "EUR",
+            "count": 5
+          },
+          {
+            "code": "USD",
+            "count": 1
+          }
+        ],
+        "currency": "EUR",
+        "totals": {
+          "count": 5,
+          "taxMinor": 423,
+          "totalMinor": 2647
+        },
+        "average": 529,
+        "buckets": [
+          {
+            "key": "2026-10",
+            "from": "2026-10-01",
+            "to": "2026-10-31",
+            "count": 1,
+            "totalMinor": 1000
+          },
+          {
+            "key": "2026-11",
+            "from": "2026-11-01",
+            "to": "2026-11-30",
+            "count": 3,
+            "totalMinor": 870
+          },
+          {
+            "key": "2026-12",
+            "from": "2026-12-01",
+            "to": "2026-12-31",
+            "count": 1,
+            "totalMinor": 777
+          }
+        ],
+        "receipts": [
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-10-31T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 1000,
+                "discountPct": 0,
+                "taxRatePct": 19
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-02T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 500,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Food"
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-02T18:00",
+            "currency": "EUR",
+            "store": {
+              "name": "B",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 250,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Food"
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-20T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 120,
+                "discountPct": 0,
+                "taxRatePct": 19,
+                "category": "Home"
+              }
+            ]
+          },
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-12-01T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 777,
+                "discountPct": 0,
+                "taxRatePct": 19
+              }
+            ]
+          }
+        ],
+        "previous": {
+          "range": {
+            "from": "2026-07-01",
+            "to": "2026-09-30"
+          },
+          "count": 0,
+          "totalMinor": 0
+        },
+        "byStore": [
+          {
+            "name": "A",
+            "count": 4,
+            "totalMinor": 2397
+          },
+          {
+            "name": "B",
+            "count": 1,
+            "totalMinor": 250
+          }
+        ],
+        "byCategory": [
+          {
+            "name": "",
+            "count": 2,
+            "totalMinor": 1777
+          },
+          {
+            "name": "Food",
+            "count": 2,
+            "totalMinor": 750
+          },
+          {
+            "name": "Home",
+            "count": 1,
+            "totalMinor": 120
+          }
+        ]
+      }
+    },
+    {
+      "period": "week",
+      "anchor": "2030-01-01",
+      "currency": "",
+      "receipts": [
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-10-31T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 1000,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 500,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T18:00",
+          "currency": "EUR",
+          "store": {
+            "name": "B",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 250,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Food"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-20T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 120,
+              "discountPct": 0,
+              "taxRatePct": 19,
+              "category": "Home"
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-21T10:00",
+          "currency": "USD",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 99,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        },
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-12-01T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 777,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        }
+      ],
+      "output": {
+        "range": {
+          "from": "2029-12-31",
+          "to": "2030-01-06"
+        },
+        "key": "2030-W01",
+        "currencies": [],
+        "currency": "",
+        "totals": {
+          "count": 0,
+          "taxMinor": 0,
+          "totalMinor": 0
+        },
+        "average": 0,
+        "buckets": [
+          {
+            "key": "2029-12-31",
+            "from": "2029-12-31",
+            "to": "2029-12-31",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2030-01-01",
+            "from": "2030-01-01",
+            "to": "2030-01-01",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2030-01-02",
+            "from": "2030-01-02",
+            "to": "2030-01-02",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2030-01-03",
+            "from": "2030-01-03",
+            "to": "2030-01-03",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2030-01-04",
+            "from": "2030-01-04",
+            "to": "2030-01-04",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2030-01-05",
+            "from": "2030-01-05",
+            "to": "2030-01-05",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2030-01-06",
+            "from": "2030-01-06",
+            "to": "2030-01-06",
+            "count": 0,
+            "totalMinor": 0
+          }
+        ],
+        "receipts": [],
+        "previous": {
+          "range": {
+            "from": "2029-12-24",
+            "to": "2029-12-30"
+          },
+          "count": 0,
+          "totalMinor": 0
+        },
+        "byStore": [],
+        "byCategory": []
+      }
+    },
+    {
+      "period": "month",
+      "anchor": "2026-11-02",
+      "currency": "",
+      "receipts": [
+        {
+          "id": "REC-X",
+          "purchasedAt": "2026-11-02T10:00",
+          "currency": "EUR",
+          "store": {
+            "name": "A",
+            "location": ""
+          },
+          "taxIncluded": true,
+          "items": [
+            {
+              "name": "x",
+              "quantity": 1,
+              "unitPriceMinor": 100,
+              "discountPct": 0,
+              "taxRatePct": 19
+            }
+          ]
+        }
+      ],
+      "output": {
+        "range": {
+          "from": "2026-11-01",
+          "to": "2026-11-30"
+        },
+        "key": "2026-11",
+        "currencies": [
+          {
+            "code": "EUR",
+            "count": 1
+          }
+        ],
+        "currency": "EUR",
+        "totals": {
+          "count": 1,
+          "taxMinor": 16,
+          "totalMinor": 100
+        },
+        "average": 100,
+        "buckets": [
+          {
+            "key": "2026-11-01",
+            "from": "2026-11-01",
+            "to": "2026-11-01",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-02",
+            "from": "2026-11-02",
+            "to": "2026-11-02",
+            "count": 1,
+            "totalMinor": 100
+          },
+          {
+            "key": "2026-11-03",
+            "from": "2026-11-03",
+            "to": "2026-11-03",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-04",
+            "from": "2026-11-04",
+            "to": "2026-11-04",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-05",
+            "from": "2026-11-05",
+            "to": "2026-11-05",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-06",
+            "from": "2026-11-06",
+            "to": "2026-11-06",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-07",
+            "from": "2026-11-07",
+            "to": "2026-11-07",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-08",
+            "from": "2026-11-08",
+            "to": "2026-11-08",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-09",
+            "from": "2026-11-09",
+            "to": "2026-11-09",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-10",
+            "from": "2026-11-10",
+            "to": "2026-11-10",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-11",
+            "from": "2026-11-11",
+            "to": "2026-11-11",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-12",
+            "from": "2026-11-12",
+            "to": "2026-11-12",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-13",
+            "from": "2026-11-13",
+            "to": "2026-11-13",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-14",
+            "from": "2026-11-14",
+            "to": "2026-11-14",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-15",
+            "from": "2026-11-15",
+            "to": "2026-11-15",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-16",
+            "from": "2026-11-16",
+            "to": "2026-11-16",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-17",
+            "from": "2026-11-17",
+            "to": "2026-11-17",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-18",
+            "from": "2026-11-18",
+            "to": "2026-11-18",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-19",
+            "from": "2026-11-19",
+            "to": "2026-11-19",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-20",
+            "from": "2026-11-20",
+            "to": "2026-11-20",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-21",
+            "from": "2026-11-21",
+            "to": "2026-11-21",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-22",
+            "from": "2026-11-22",
+            "to": "2026-11-22",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-23",
+            "from": "2026-11-23",
+            "to": "2026-11-23",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-24",
+            "from": "2026-11-24",
+            "to": "2026-11-24",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-25",
+            "from": "2026-11-25",
+            "to": "2026-11-25",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-26",
+            "from": "2026-11-26",
+            "to": "2026-11-26",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-27",
+            "from": "2026-11-27",
+            "to": "2026-11-27",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-28",
+            "from": "2026-11-28",
+            "to": "2026-11-28",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-29",
+            "from": "2026-11-29",
+            "to": "2026-11-29",
+            "count": 0,
+            "totalMinor": 0
+          },
+          {
+            "key": "2026-11-30",
+            "from": "2026-11-30",
+            "to": "2026-11-30",
+            "count": 0,
+            "totalMinor": 0
+          }
+        ],
+        "receipts": [
+          {
+            "id": "REC-X",
+            "purchasedAt": "2026-11-02T10:00",
+            "currency": "EUR",
+            "store": {
+              "name": "A",
+              "location": ""
+            },
+            "taxIncluded": true,
+            "items": [
+              {
+                "name": "x",
+                "quantity": 1,
+                "unitPriceMinor": 100,
+                "discountPct": 0,
+                "taxRatePct": 19
+              }
+            ]
+          }
+        ],
+        "previous": {
+          "range": {
+            "from": "2026-10-01",
+            "to": "2026-10-31"
+          },
+          "count": 0,
+          "totalMinor": 0
+        },
+        "byStore": [
+          {
+            "name": "A",
+            "count": 1,
+            "totalMinor": 100
+          }
+        ],
+        "byCategory": []
+      }
+    }
+  ],
+  "csv": {
+    "receipt": {
+      "id": "REC-2026-00007",
+      "purchasedAt": "2026-11-02T10:00",
+      "currency": "EUR",
+      "store": {
+        "name": "Rewe, Mitte",
+        "location": ""
+      },
+      "taxIncluded": true,
+      "items": [
+        {
+          "name": "x",
+          "quantity": 1,
+          "unitPriceMinor": 1190,
+          "discountPct": 0,
+          "taxRatePct": 19
+        }
+      ]
+    },
+    "en": "﻿ID,Date,Store,Location,Tax,Total,Currency\r\nREC-2026-00007,2026-11-02 10:00,\"Rewe, Mitte\",,1.90,11.90,EUR\r\n",
+    "de": "﻿ID;Datum;Geschäft;Ort;Steuer;Summe;Währung\r\nREC-2026-00007;2026-11-02 10:00;Rewe, Mitte;;1,90;11,90;EUR\r\n",
+    "headersEn": [
+      "ID",
+      "Date",
+      "Store",
+      "Location",
+      "Tax",
+      "Total",
+      "Currency"
+    ],
+    "headersDe": [
+      "ID",
+      "Datum",
+      "Geschäft",
+      "Ort",
+      "Steuer",
+      "Summe",
+      "Währung"
+    ],
+    "digitsEur": 2,
+    "digitsJpy": 0
+  }
+}
